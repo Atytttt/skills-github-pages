@@ -1,5 +1,5 @@
 ---
 title: Welcome to my blog!
-
-I'm Angels
 ---
+
+This is a blog where I practice my skills
